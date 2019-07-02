@@ -1,1 +1,6 @@
-02/07/2019
+Current Status
+
+2/07/2019
+We’ve updated the code with the continued help of Saint who is studying computer science in Melbourne. The code has been drastically simplified using a combination of array building and case switching instead of creating a paragraph to implement every menu item. Now that we have the foundations some what completed, we will be working on pseudo code to begin designing control for the in built algae culturing system.
+
+![Feed chamber pseudo code](https://lh3.googleusercontent.com/iNRoqIj6ruW4ofJiAxwxmUWKgELilV3KaqUUWQENR7hiaqp0SuU7nXZmvh3LXhHhGmAUA9WXJop1f_VZnwkrIhpQ2W65vw4zKcqZAK-xG0die2sIg-zFLsnUOxPa5_YSwWHfM-wGlXQRPUHJ502h6HR1lX4e9ku4XsWB0xVBCmtn55PI9wY-GdT6UZ6LsdkqGzpVGMo_zcZMEsYJ_p1Q46-VQ5PnfF1mIiIY2rY6XawF6NQWFwk3JaoTvszDoGjJx7NCe6sAMxlR29JZ26Qwa6pQFQrAYPA0A1blqvcjCCiIkw0PMhiWAXomQ_sgb_nSKqOXl6PPaiaUdbhr37_fgTEuard6kev24xYOga84Sa2sxx9UHkbKuysPfw21UQ747RgqGOWPPs71JR6Vr6gCx90LDNR48wjiFtoVDJqUqqe2ips7gAcgBOwlFOjkzfIStL7gmKQJCSvf2Q85GeUyXmPYmQHK5aHrQGZkWQQOGClKxIqYX-8CM-2SuDYsT3H-jCOqLdR1oXI5dhEVwCYWp6AnjPA5NhP8tcQ-OtYAp2HdmlXwg9LmY6e1-cI6SWTOCfcjW4eRjQSI6K3u3wojWoG6mrpTAdnJk_PN0OE6qUamx0XSN8ty7Amz9L5s4YjsdkF2D0kfo8v5G8-6CSwxzjpufqZWMCY=w1250-h937-no)
