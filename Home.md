@@ -1,11 +1,5 @@
 # Tardigrade Bioreactor
 
-Current Status
-
-2/07/2019
-We’ve updated the code with the continued help of Saint who is studying computer science in Melbourne. The code has been drastically simplified using a combination of array building and case switching instead of creating a paragraph to implement every menu item. Now that we have the foundations some what completed, we will be working on pseudo code to begin designing control for the in built algae culturing system.
-
-![Algae feed chamber pseudo code](https://photos.google.com/album/AF1QipPQA9U-5OwvV0GLycl_hPv00aHT9mXeWru_cqCN/photo/AF1QipMCyKSUTb0iZYTCUxnX4jcqg_6yCd1lOD2wnl_w)
 
 
 ## Overview
